@@ -1,0 +1,33 @@
+{
+ "kind": "update",
+ "product": "ALIEF_ESTIMATEPRO",
+ "version": "1.1.0",
+ "date": "2026-12-13",
+ "file": "ALIEF_ESTIMATEPRO_Setup_1.1.0.exe",
+ "size": 59675102,
+ "sha256": "dd79f28590ffaedfb6014d1b8a225fcd95a8fe1f7f9e4ee95410e3f40933ccd9",
+ "notes": [
+  "Modul baru Dry Docking & Repair: budget summary, hull repair cost sheet, steel renewal calculation, machinery overhaul checklist, material cost tracking, repair progress dashboard",
+  "Halaman baru Progress & Tracking: progress per kelompok pekerjaan, earned value, biaya aktual, pelacakan biaya material",
+  "Laporan lebih mudah dibaca: kotak angka kunci (KPI), dashboard progress, bab Progress and Cost Control, huruf tabel lebih besar",
+  "Owner's budget dan variance di ringkasan; sewa dok dan biaya harian mengikuti jadwal"
+ ],
+ "min_version": "",
+ "url": "",
+ "issuer": "PT. Alief Energy Utama",
+ "parts": [
+  {
+   "file": "ALIEF_ESTIMATEPRO_Setup_1.1.0.exe.part00",
+   "size": 47185920,
+   "sha256": "e319c34d9ab1f25f88aa7cd0289df13b35d14b903dbed1447d6a6167746887cb",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-estimatepro-update/main/ALIEF_ESTIMATEPRO_Setup_1.1.0.exe.part00"
+  },
+  {
+   "file": "ALIEF_ESTIMATEPRO_Setup_1.1.0.exe.part01",
+   "size": 12489182,
+   "sha256": "322e3adeccd6d7bfa264ccf1ea7800f6ca6375479591471845c9806bdf683935",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-estimatepro-update/main/ALIEF_ESTIMATEPRO_Setup_1.1.0.exe.part01"
+  }
+ ],
+ "signature": "piVgMFJ5Oal3oMw5sy2fX4Aiwt1RNAsE+xZgVqDxNFE/fGAKLpvRDGr6g7o/2WrcBd9S1vrqzBk6knlna69zDw=="
+}
