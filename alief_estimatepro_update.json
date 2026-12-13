@@ -1,33 +1,32 @@
 {
  "kind": "update",
  "product": "ALIEF_ESTIMATEPRO",
- "version": "1.1.1",
+ "version": "1.1.2",
  "date": "2026-12-13",
- "file": "ALIEF_ESTIMATEPRO_Setup_1.1.1.exe",
- "size": 59883748,
- "sha256": "c686991577c7eeb22ef9c88eb88e63d9f4d04563fe4d7cdeec5e08787be76b2e",
+ "file": "ALIEF_ESTIMATEPRO_Setup_1.1.2.exe",
+ "size": 60163621,
+ "sha256": "f0210125682f0e356e6d3d190d8dbac5fd5e7f541291f69f60596d957e3fcd34",
  "notes": [
-  "Harga dikaji ulang ke level galangan Batam: tongkang sesuai patokan berat baja x SGD 1.800, kapal bermesin turun 35-45 %",
-  "Deck cargo barge tanpa sistem piping; pembanding harga per ton baja (SGD) di Summary dan laporan",
-  "Alat navigasi, komunikasi dan keselamatan dirinci per alat dengan acuan SOLAS / NCVS; pilihan Trading area",
-  "Kotak angka tanpa panah naik-turun; roda mouse tidak lagi mengubah nilai"
+  "Maker list: maker yang umum dipakai galangan Indonesia, di tab baru halaman Shipbuilding, di laporan dan di Excel",
+  "Gambar profil kapal, penampang tengah dan sampul laporan mengikuti tipe kapal yang dipilih",
+  "Termasuk 1.1.1: harga Batam dikaji ulang, alat navigasi - komunikasi - keselamatan dirinci, kotak angka tanpa panah dan aman dari roda mouse"
  ],
  "min_version": "",
  "url": "",
  "issuer": "PT. Alief Energy Utama",
  "parts": [
   {
-   "file": "ALIEF_ESTIMATEPRO_Setup_1.1.1.exe.part00",
+   "file": "ALIEF_ESTIMATEPRO_Setup_1.1.2.exe.part00",
    "size": 47185920,
-   "sha256": "cae301f7c6d6b3b110472c2a557089bbc10054cdb6cfd622bd11fdf7572426a3",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-estimatepro-update/main/ALIEF_ESTIMATEPRO_Setup_1.1.1.exe.part00"
+   "sha256": "8f68b8c24dbb9d622bb428e426068ff1905c8f93bb0d0089dc72ecea84feab72",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-estimatepro-update/main/ALIEF_ESTIMATEPRO_Setup_1.1.2.exe.part00"
   },
   {
-   "file": "ALIEF_ESTIMATEPRO_Setup_1.1.1.exe.part01",
-   "size": 12697828,
-   "sha256": "66e00d97f3ce10ea9035274d7899296ee2ce69c7c0275cc372a889c0858e984f",
-   "url": "https://raw.githubusercontent.com/aliefen/alief-estimatepro-update/main/ALIEF_ESTIMATEPRO_Setup_1.1.1.exe.part01"
+   "file": "ALIEF_ESTIMATEPRO_Setup_1.1.2.exe.part01",
+   "size": 12977701,
+   "sha256": "7cfcd8898a7cdf56427b187b90314bf8a4552d39ec76b9042bc661705b3a4cd2",
+   "url": "https://raw.githubusercontent.com/aliefen/alief-estimatepro-update/main/ALIEF_ESTIMATEPRO_Setup_1.1.2.exe.part01"
   }
  ],
- "signature": "PQOSHoSWtKF3wACNhjuBHekOTv2LR0G4umSqsrnvGuM64eonP5WMI3OHEhSQ/cB3M48Zq0bTJbuh6uZdhSsXDA=="
+ "signature": "u1vx6dsyfthxfYYjzNIGol7I9giWBjXuzz7r8wZ1hf9XTLqj1dZFlX4ndnQvy1BvykNx4FC9mD2LlnxQMS6eDw=="
 }
